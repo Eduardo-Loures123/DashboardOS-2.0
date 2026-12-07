@@ -47,3 +47,11 @@ credentials.json
 /backups_locais/
 tests/*-protected-before.json
 tests/*-protected-after.json
+
+# Relatorios internos de desenvolvimento
+/RELATORIO_*.md
+/VALIDACAO_*.md
+
+# Documentos importantes que devem ser preservados
+!/RELATORIO_PREPARACAO_EC2.md
+!/VALIDACAO_REFINAMENTO_2_1_2.md
